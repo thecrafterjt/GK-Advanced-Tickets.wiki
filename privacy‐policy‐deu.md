@@ -1,6 +1,7 @@
 # Datenschutzerklärung für GK Advanced Tickets
+**English version:** [privacy‐policy‐eng](https://github.com/thecrafterjt/GK-Advanced-Tickets/wiki/privacy%E2%80%90policy%E2%80%90eng)
 
-**Zuletzt aktualisiert:** 2026/08/07 [V1.0]
+**Zuletzt aktualisiert:** 2026/08/07 [V1.1]
 
 Diese Datenschutzerklärung erklärt, wie GK Advanced Tickets ("der Bot") deine Daten erfasst, verwendet, speichert und schützt, wenn du mit ihm auf der Discord-Plattform interagierst. 
 
